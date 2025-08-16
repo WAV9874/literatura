@@ -1,0 +1,20 @@
+# Maven / Java
+target/
+*.log
+*.iml
+*.class
+hs_err_pid*
+replay_pid*
+
+# IDE
+.idea/
+.vscode/
+*.ipr
+*.iws
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Otros
+.logs/
